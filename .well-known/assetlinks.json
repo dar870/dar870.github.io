@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.dar870.twa",
-    "sha256_cert_fingerprints": ["7F:84:83:A9:43:41:29:D5:06:4B:A9:A2:C9:6B:67:DC:6C:F0:FF:A4:8B:48:22:D8:B0:23:A0:F2:D9:A5:56:D3"]
+    "sha256_cert_fingerprints": [
+      "7F:84:83:A9:43:41:29:D5:06:4B:A9:A2:C9:6B:67:DC:6C:F0:FF:A4:8B:48:22:D8:B0:23:A0:F2:D9:A5:56:D3",
+      "36:C6:96:6C:84:21:FF:70:D4:3B:C5:3B:D6:B8:F6:3B:B7:C6:29:17:C5:80:9A:2F:12:EF:57:67:22:70:8B:B2"
+    ]
   }
 }]
